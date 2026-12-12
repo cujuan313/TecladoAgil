@@ -1,2 +1,2 @@
-# Teclado-gil
+# Tecladoagil
 Web para practicar mecanografía 
