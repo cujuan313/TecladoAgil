@@ -4,6 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Teclado Ágil: práctica de mecanografía en español con tildes, sonidos y temas claro/oscuro.",
+  "homepage": "https://teclado-agil.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cujuan313/TecladoAgil.git"
+  },
   "engines": {
     "node": ">=20.19"
   },

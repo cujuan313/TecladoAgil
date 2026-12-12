@@ -2,6 +2,8 @@
 
 Aplicación web para practicar mecanografía en español. Incluye textos con tildes, ñ y diéresis, sonidos sintetizados, estadísticas en vivo, historial local y temas claro y oscuro con un acabado visual tipo aurora.
 
+**Demo en vivo:** [https://teclado-agil.vercel.app/](https://teclado-agil.vercel.app/)
+
 ## Características
 
 - **Cinco modos de práctica**
@@ -56,15 +58,19 @@ El workflow de GitHub Actions (`.github/workflows/ci.yml`) ejecuta `npm ci`, las
 
 ## Despliegue en Vercel
 
+La versión de producción está disponible en **[https://teclado-agil.vercel.app/](https://teclado-agil.vercel.app/)**.
+
+Para desplegarla de nuevo o en otra cuenta:
+
 1. Sube el proyecto a un repositorio de GitHub.
 2. En [Vercel](https://vercel.com/new), importa el repositorio.
 3. Vercel detecta Vite automáticamente:
    - **Framework preset**: Vite
    - **Build command**: `npm run build`
    - **Output directory**: `dist`
-4. Pulsa **Deploy**.
+4. No añadas variables de entorno. Pulsa **Deploy**.
 
-No hacen falta variables de entorno ni rewrites: la app es una única página y todos los datos se guardan en el navegador. Cada push a `main` volverá a desplegar automáticamente.
+No hacen falta variables de entorno ni rewrites: la app es una única página y todos los datos se guardan en el navegador. Cada push a `main` vuelve a desplegar automáticamente.
 
 ### Publicar en GitHub
 
@@ -73,7 +79,7 @@ git init
 git add .
 git commit -m "Añade Teclado Ágil"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/teclado-agil.git
+git remote add origin https://github.com/cujuan313/TecladoAgil.git
 git push -u origin main
 ```
 
